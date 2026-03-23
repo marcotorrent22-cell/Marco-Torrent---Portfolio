@@ -1,1 +1,50 @@
+import Navbar from "@/components/Navbar";
+import { Button } from "@/components/ui/button";
 
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <Navbar />
+
+      {/* Hero */}
+      <section id="accueil" className="min-h-screen flex items-center justify-center px-6">
+        <div className="text-center max-w-2xl">
+          <h1 className="text-5xl md:text-6xl font-bold text-foreground tracking-tight mb-4">
+            Marco Torrent
+          </h1>
+          <p className="text-lg md:text-xl text-muted-foreground mb-2">
+            Étudiant en Double Diplôme Ingénierie & Management (EDHEC / UTC)
+          </p>
+          <p className="text-base text-muted-foreground mb-8">
+            En recherche d'un stage en Business Data Analysis pour Janvier 2027
+          </p>
+          <Button asChild size="lg" className="rounded-full px-8">
+            <a href="#contact">Me contacter</a>
+          </Button>
+        </div>
+      </section>
+
+      {/* Parcours */}
+      <section id="parcours" className="min-h-[50vh] flex items-center justify-center px-6 py-20">
+        <p className="text-muted-foreground text-sm">Section Parcours — à venir</p>
+      </section>
+
+      {/* Projets */}
+      <section id="projets" className="min-h-[50vh] flex items-center justify-center px-6 py-20 bg-secondary/50">
+        <p className="text-muted-foreground text-sm">Section Projets — à venir</p>
+      </section>
+
+      {/* CV */}
+      <section id="cv" className="min-h-[50vh] flex items-center justify-center px-6 py-20">
+        <p className="text-muted-foreground text-sm">Section CV — à venir</p>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="min-h-[50vh] flex items-center justify-center px-6 py-20 bg-secondary/50">
+        <p className="text-muted-foreground text-sm">Section Contact — à venir</p>
+      </section>
+    </div>
+  );
+};
+
+export default Index;
